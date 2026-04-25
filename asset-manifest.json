@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ace-english-elite/static/css/main.4964fc2f.css",
+    "main.js": "/ace-english-elite/static/js/main.ac580e8d.js",
+    "index.html": "/ace-english-elite/index.html",
+    "main.4964fc2f.css.map": "/ace-english-elite/static/css/main.4964fc2f.css.map",
+    "main.ac580e8d.js.map": "/ace-english-elite/static/js/main.ac580e8d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4964fc2f.css",
+    "static/js/main.ac580e8d.js"
+  ]
+}
